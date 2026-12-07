@@ -1,32 +1,5 @@
 [
   {
-    "meet_id": 183,
-    "meet": "Club Time Trials November 2024",
-    "date": "2024-11-04",
-    "course": "SCM",
-    "event": "50 Freestyle",
-    "time": "35.27",
-    "place": ""
-  },
-  {
-    "meet_id": 183,
-    "meet": "Club Time Trials November 2024",
-    "date": "2024-11-04",
-    "course": "SCM",
-    "event": "100 Breaststroke",
-    "time": "1:49.89",
-    "place": ""
-  },
-  {
-    "meet_id": 185,
-    "meet": "South Lanarkshire Development",
-    "date": "2024-11-16",
-    "course": "SCM",
-    "event": "100 Freestyle",
-    "time": "1:15.90",
-    "place": "1"
-  },
-  {
     "meet_id": 186,
     "meet": "Larkhall Club Championships 20",
     "date": "2024-12-08",
@@ -1230,6 +1203,78 @@
     "course": "SCM",
     "event": "200 IM",
     "time": "2:33.44",
+    "place": "1"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Freestyle",
+    "time": "27.88",
+    "place": "1"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Freestyle",
+    "time": "29.20",
+    "place": "3"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Breaststroke",
+    "time": "36.14",
+    "place": "1"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Breaststroke",
+    "time": "37.22",
+    "place": "2"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Butterfly",
+    "time": "30.71",
+    "place": "1"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Butterfly",
+    "time": "31.91",
+    "place": "1"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "100 IM",
+    "time": "1:10.29",
+    "place": "1"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "100 IM",
+    "time": "1:12.51",
     "place": "1"
   }
 ]

@@ -1,46 +1,6 @@
 [
   {
     "ath_id": null,
-    "last": "Connor",
-    "first": "Richard",
-    "gender": "M",
-    "age": "11",
-    "event": "50 Backstroke",
-    "time": "41.87",
-    "place": ""
-  },
-  {
-    "ath_id": null,
-    "last": "Connor",
-    "first": "Richard",
-    "gender": "M",
-    "age": "11",
-    "event": "50 Breaststroke",
-    "time": "48.68",
-    "place": "2"
-  },
-  {
-    "ath_id": null,
-    "last": "Connor",
-    "first": "Richard",
-    "gender": "M",
-    "age": "11",
-    "event": "100 Breaststroke",
-    "time": "1:46.29",
-    "place": "3"
-  },
-  {
-    "ath_id": null,
-    "last": "Connor",
-    "first": "Richard",
-    "gender": "M",
-    "age": "11",
-    "event": "100 Butterfly",
-    "time": "1:38.12",
-    "place": "2"
-  },
-  {
-    "ath_id": null,
     "last": "Fletcher",
     "first": "Connie",
     "gender": "F",

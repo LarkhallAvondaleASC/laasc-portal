@@ -1,1 +1,942 @@
-[]
+[
+  {
+    "ath_id": null,
+    "last": "Addison",
+    "first": "Heidi",
+    "gender": "F",
+    "age": "14",
+    "event": "50 Freestyle",
+    "time": "29.48",
+    "place": "10"
+  },
+  {
+    "ath_id": null,
+    "last": "Addison",
+    "first": "Heidi",
+    "gender": "F",
+    "age": "14",
+    "event": "50 Freestyle",
+    "time": "30.06",
+    "place": "10"
+  },
+  {
+    "ath_id": null,
+    "last": "Addison",
+    "first": "Heidi",
+    "gender": "F",
+    "age": "14",
+    "event": "50 Backstroke",
+    "time": "32.97",
+    "place": "5"
+  },
+  {
+    "ath_id": null,
+    "last": "Addison",
+    "first": "Heidi",
+    "gender": "F",
+    "age": "14",
+    "event": "50 Backstroke",
+    "time": "33.01",
+    "place": "5"
+  },
+  {
+    "ath_id": null,
+    "last": "Addison",
+    "first": "Heidi",
+    "gender": "F",
+    "age": "14",
+    "event": "50 Breaststroke",
+    "time": "36.26",
+    "place": "3"
+  },
+  {
+    "ath_id": null,
+    "last": "Addison",
+    "first": "Heidi",
+    "gender": "F",
+    "age": "14",
+    "event": "50 Breaststroke",
+    "time": "37.44",
+    "place": "4"
+  },
+  {
+    "ath_id": null,
+    "last": "Addison",
+    "first": "Heidi",
+    "gender": "F",
+    "age": "14",
+    "event": "50 Butterfly",
+    "time": "33.00",
+    "place": "9"
+  },
+  {
+    "ath_id": null,
+    "last": "Addison",
+    "first": "Heidi",
+    "gender": "F",
+    "age": "14",
+    "event": "50 Butterfly",
+    "time": "33.11",
+    "place": "10"
+  },
+  {
+    "ath_id": null,
+    "last": "Addison",
+    "first": "Heidi",
+    "gender": "F",
+    "age": "14",
+    "event": "100 IM",
+    "time": "1:12.76",
+    "place": "6"
+  },
+  {
+    "ath_id": null,
+    "last": "Addison",
+    "first": "Heidi",
+    "gender": "F",
+    "age": "14",
+    "event": "100 IM",
+    "time": "1:13.66",
+    "place": "6"
+  },
+  {
+    "ath_id": null,
+    "last": "Addison",
+    "first": "Wendy",
+    "gender": "F",
+    "age": "12",
+    "event": "50 Freestyle",
+    "time": "30.82",
+    "place": "3"
+  },
+  {
+    "ath_id": null,
+    "last": "Addison",
+    "first": "Wendy",
+    "gender": "F",
+    "age": "12",
+    "event": "50 Freestyle",
+    "time": "31.42",
+    "place": "4"
+  },
+  {
+    "ath_id": null,
+    "last": "Addison",
+    "first": "Wendy",
+    "gender": "F",
+    "age": "12",
+    "event": "50 Backstroke",
+    "time": "35.36",
+    "place": "2"
+  },
+  {
+    "ath_id": null,
+    "last": "Addison",
+    "first": "Wendy",
+    "gender": "F",
+    "age": "12",
+    "event": "50 Backstroke",
+    "time": "35.43",
+    "place": "2"
+  },
+  {
+    "ath_id": null,
+    "last": "Addison",
+    "first": "Wendy",
+    "gender": "F",
+    "age": "12",
+    "event": "50 Breaststroke",
+    "time": "38.90",
+    "place": "1"
+  },
+  {
+    "ath_id": null,
+    "last": "Addison",
+    "first": "Wendy",
+    "gender": "F",
+    "age": "12",
+    "event": "50 Breaststroke",
+    "time": "39.80",
+    "place": "1"
+  },
+  {
+    "ath_id": null,
+    "last": "Addison",
+    "first": "Wendy",
+    "gender": "F",
+    "age": "12",
+    "event": "100 IM",
+    "time": "1:16.70",
+    "place": "1"
+  },
+  {
+    "ath_id": null,
+    "last": "Addison",
+    "first": "Wendy",
+    "gender": "F",
+    "age": "12",
+    "event": "100 IM",
+    "time": "1:17.42",
+    "place": "1"
+  },
+  {
+    "ath_id": null,
+    "last": "Buchan",
+    "first": "Oliver",
+    "gender": "M",
+    "age": "13",
+    "event": "50 Freestyle",
+    "time": "29.16",
+    "place": ""
+  },
+  {
+    "ath_id": null,
+    "last": "Buchan",
+    "first": "Oliver",
+    "gender": "M",
+    "age": "13",
+    "event": "50 Freestyle",
+    "time": "29.43",
+    "place": "9"
+  },
+  {
+    "ath_id": null,
+    "last": "Buchan",
+    "first": "Oliver",
+    "gender": "M",
+    "age": "13",
+    "event": "50 Freestyle",
+    "time": "29.80",
+    "place": "9"
+  },
+  {
+    "ath_id": null,
+    "last": "Buchan",
+    "first": "Oliver",
+    "gender": "M",
+    "age": "13",
+    "event": "50 Backstroke",
+    "time": "33.79",
+    "place": ""
+  },
+  {
+    "ath_id": null,
+    "last": "Buchan",
+    "first": "Oliver",
+    "gender": "M",
+    "age": "13",
+    "event": "50 Backstroke",
+    "time": "33.94",
+    "place": "7"
+  },
+  {
+    "ath_id": null,
+    "last": "Buchan",
+    "first": "Oliver",
+    "gender": "M",
+    "age": "13",
+    "event": "50 Backstroke",
+    "time": "35.49",
+    "place": "10"
+  },
+  {
+    "ath_id": null,
+    "last": "Buchan",
+    "first": "Oliver",
+    "gender": "M",
+    "age": "13",
+    "event": "50 Breaststroke",
+    "time": "40.60",
+    "place": "15"
+  },
+  {
+    "ath_id": null,
+    "last": "Buchan",
+    "first": "Oliver",
+    "gender": "M",
+    "age": "13",
+    "event": "50 Butterfly",
+    "time": "34.38",
+    "place": "15"
+  },
+  {
+    "ath_id": null,
+    "last": "Buchan",
+    "first": "Oliver",
+    "gender": "M",
+    "age": "13",
+    "event": "100 IM",
+    "time": "1:18.43",
+    "place": "14"
+  },
+  {
+    "ath_id": null,
+    "last": "Connor",
+    "first": "Carys",
+    "gender": "F",
+    "age": "13",
+    "event": "50 Freestyle",
+    "time": "31.71",
+    "place": "11"
+  },
+  {
+    "ath_id": null,
+    "last": "Connor",
+    "first": "Carys",
+    "gender": "F",
+    "age": "13",
+    "event": "50 Backstroke",
+    "time": "39.41",
+    "place": "16"
+  },
+  {
+    "ath_id": null,
+    "last": "Connor",
+    "first": "Carys",
+    "gender": "F",
+    "age": "13",
+    "event": "50 Breaststroke",
+    "time": "43.58",
+    "place": "18"
+  },
+  {
+    "ath_id": null,
+    "last": "Connor",
+    "first": "Carys",
+    "gender": "F",
+    "age": "13",
+    "event": "50 Butterfly",
+    "time": "37.76",
+    "place": "19"
+  },
+  {
+    "ath_id": null,
+    "last": "Connor",
+    "first": "Carys",
+    "gender": "F",
+    "age": "13",
+    "event": "100 IM",
+    "time": "1:24.78",
+    "place": "20"
+  },
+  {
+    "ath_id": null,
+    "last": "Easton",
+    "first": "Joshua",
+    "gender": "M",
+    "age": "12",
+    "event": "50 Freestyle",
+    "time": "27.88",
+    "place": "1"
+  },
+  {
+    "ath_id": null,
+    "last": "Easton",
+    "first": "Joshua",
+    "gender": "M",
+    "age": "12",
+    "event": "50 Freestyle",
+    "time": "29.20",
+    "place": "3"
+  },
+  {
+    "ath_id": null,
+    "last": "Easton",
+    "first": "Joshua",
+    "gender": "M",
+    "age": "12",
+    "event": "50 Breaststroke",
+    "time": "36.14",
+    "place": "1"
+  },
+  {
+    "ath_id": null,
+    "last": "Easton",
+    "first": "Joshua",
+    "gender": "M",
+    "age": "12",
+    "event": "50 Breaststroke",
+    "time": "37.22",
+    "place": "2"
+  },
+  {
+    "ath_id": null,
+    "last": "Easton",
+    "first": "Joshua",
+    "gender": "M",
+    "age": "12",
+    "event": "50 Butterfly",
+    "time": "30.71",
+    "place": "1"
+  },
+  {
+    "ath_id": null,
+    "last": "Easton",
+    "first": "Joshua",
+    "gender": "M",
+    "age": "12",
+    "event": "50 Butterfly",
+    "time": "31.91",
+    "place": "1"
+  },
+  {
+    "ath_id": null,
+    "last": "Easton",
+    "first": "Joshua",
+    "gender": "M",
+    "age": "12",
+    "event": "100 IM",
+    "time": "1:10.29",
+    "place": "1"
+  },
+  {
+    "ath_id": null,
+    "last": "Easton",
+    "first": "Joshua",
+    "gender": "M",
+    "age": "12",
+    "event": "100 IM",
+    "time": "1:12.51",
+    "place": "1"
+  },
+  {
+    "ath_id": null,
+    "last": "Gilchrist",
+    "first": "Campbell",
+    "gender": "M",
+    "age": "11",
+    "event": "50 Freestyle",
+    "time": "33.64",
+    "place": "18"
+  },
+  {
+    "ath_id": null,
+    "last": "Gilchrist",
+    "first": "Campbell",
+    "gender": "M",
+    "age": "11",
+    "event": "50 Backstroke",
+    "time": "38.28",
+    "place": "7"
+  },
+  {
+    "ath_id": null,
+    "last": "Gilchrist",
+    "first": "Campbell",
+    "gender": "M",
+    "age": "11",
+    "event": "50 Backstroke",
+    "time": "38.44",
+    "place": "8"
+  },
+  {
+    "ath_id": null,
+    "last": "Gilchrist",
+    "first": "Campbell",
+    "gender": "M",
+    "age": "11",
+    "event": "50 Butterfly",
+    "time": "40.68",
+    "place": "21"
+  },
+  {
+    "ath_id": null,
+    "last": "Gilchrist",
+    "first": "Campbell",
+    "gender": "M",
+    "age": "11",
+    "event": "100 IM",
+    "time": "1:30.71",
+    "place": "23"
+  },
+  {
+    "ath_id": null,
+    "last": "Innes",
+    "first": "Sofi",
+    "gender": "F",
+    "age": "13",
+    "event": "50 Freestyle",
+    "time": "30.63",
+    "place": "7"
+  },
+  {
+    "ath_id": null,
+    "last": "Innes",
+    "first": "Sofi",
+    "gender": "F",
+    "age": "13",
+    "event": "50 Freestyle",
+    "time": "30.92",
+    "place": "7"
+  },
+  {
+    "ath_id": null,
+    "last": "Innes",
+    "first": "Sofi",
+    "gender": "F",
+    "age": "13",
+    "event": "50 Backstroke",
+    "time": "37.56",
+    "place": "12"
+  },
+  {
+    "ath_id": null,
+    "last": "Innes",
+    "first": "Sofi",
+    "gender": "F",
+    "age": "13",
+    "event": "50 Breaststroke",
+    "time": "42.26",
+    "place": "13"
+  },
+  {
+    "ath_id": null,
+    "last": "Innes",
+    "first": "Sofi",
+    "gender": "F",
+    "age": "13",
+    "event": "50 Butterfly",
+    "time": "34.13",
+    "place": "10"
+  },
+  {
+    "ath_id": null,
+    "last": "Innes",
+    "first": "Sofi",
+    "gender": "F",
+    "age": "13",
+    "event": "50 Butterfly",
+    "time": "34.62",
+    "place": "10"
+  },
+  {
+    "ath_id": null,
+    "last": "Innes",
+    "first": "Sofi",
+    "gender": "F",
+    "age": "13",
+    "event": "100 IM",
+    "time": "1:19.76",
+    "place": "13"
+  },
+  {
+    "ath_id": null,
+    "last": "McCarthy",
+    "first": "Alexis",
+    "gender": "F",
+    "age": "13",
+    "event": "50 Freestyle",
+    "time": "33.48",
+    "place": "21"
+  },
+  {
+    "ath_id": null,
+    "last": "McCarthy",
+    "first": "Alexis",
+    "gender": "F",
+    "age": "13",
+    "event": "50 Backstroke",
+    "time": "41.01",
+    "place": "22"
+  },
+  {
+    "ath_id": null,
+    "last": "McCarthy",
+    "first": "Alexis",
+    "gender": "F",
+    "age": "13",
+    "event": "50 Breaststroke",
+    "time": "45.77",
+    "place": "26"
+  },
+  {
+    "ath_id": null,
+    "last": "McCarthy",
+    "first": "Alexis",
+    "gender": "F",
+    "age": "13",
+    "event": "50 Butterfly",
+    "time": "37.67",
+    "place": "18"
+  },
+  {
+    "ath_id": null,
+    "last": "McCarthy",
+    "first": "Alexis",
+    "gender": "F",
+    "age": "13",
+    "event": "100 IM",
+    "time": "1:27.14",
+    "place": "27"
+  },
+  {
+    "ath_id": null,
+    "last": "Moore",
+    "first": "Ava",
+    "gender": "F",
+    "age": "14",
+    "event": "50 Backstroke",
+    "time": "40.38",
+    "place": "32"
+  },
+  {
+    "ath_id": null,
+    "last": "Moore",
+    "first": "Ava",
+    "gender": "F",
+    "age": "14",
+    "event": "50 Breaststroke",
+    "time": "45.45",
+    "place": "34"
+  },
+  {
+    "ath_id": null,
+    "last": "Moore",
+    "first": "Ava",
+    "gender": "F",
+    "age": "14",
+    "event": "100 IM",
+    "time": "1:32.72",
+    "place": "39"
+  },
+  {
+    "ath_id": null,
+    "last": "Neeson",
+    "first": "Zakk",
+    "gender": "M",
+    "age": "15",
+    "event": "50 Freestyle",
+    "time": "27.07",
+    "place": "12"
+  },
+  {
+    "ath_id": null,
+    "last": "Neeson",
+    "first": "Zakk",
+    "gender": "M",
+    "age": "15",
+    "event": "50 Backstroke",
+    "time": "32.06",
+    "place": "8"
+  },
+  {
+    "ath_id": null,
+    "last": "Neeson",
+    "first": "Zakk",
+    "gender": "M",
+    "age": "15",
+    "event": "50 Backstroke",
+    "time": "32.41",
+    "place": "10"
+  },
+  {
+    "ath_id": null,
+    "last": "Neeson",
+    "first": "Zakk",
+    "gender": "M",
+    "age": "15",
+    "event": "50 Breaststroke",
+    "time": "35.00",
+    "place": "8"
+  },
+  {
+    "ath_id": null,
+    "last": "Neeson",
+    "first": "Zakk",
+    "gender": "M",
+    "age": "15",
+    "event": "50 Breaststroke",
+    "time": "35.18",
+    "place": "9"
+  },
+  {
+    "ath_id": null,
+    "last": "Neeson",
+    "first": "Zakk",
+    "gender": "M",
+    "age": "15",
+    "event": "50 Butterfly",
+    "time": "31.61",
+    "place": "14"
+  },
+  {
+    "ath_id": null,
+    "last": "Neeson",
+    "first": "Zakk",
+    "gender": "M",
+    "age": "15",
+    "event": "100 IM",
+    "time": "1:18.13",
+    "place": "20"
+  },
+  {
+    "ath_id": null,
+    "last": "Perrie",
+    "first": "Sam",
+    "gender": "M",
+    "age": "15",
+    "event": "50 Freestyle",
+    "time": "26.93",
+    "place": "9"
+  },
+  {
+    "ath_id": null,
+    "last": "Perrie",
+    "first": "Sam",
+    "gender": "M",
+    "age": "15",
+    "event": "50 Freestyle",
+    "time": "27.04",
+    "place": "8"
+  },
+  {
+    "ath_id": null,
+    "last": "Perrie",
+    "first": "Sam",
+    "gender": "M",
+    "age": "15",
+    "event": "50 Breaststroke",
+    "time": "38.39",
+    "place": "18"
+  },
+  {
+    "ath_id": null,
+    "last": "Perrie",
+    "first": "Sam",
+    "gender": "M",
+    "age": "15",
+    "event": "50 Butterfly",
+    "time": "30.12",
+    "place": "8"
+  },
+  {
+    "ath_id": null,
+    "last": "Perrie",
+    "first": "Sam",
+    "gender": "M",
+    "age": "15",
+    "event": "50 Butterfly",
+    "time": "30.47",
+    "place": "10"
+  },
+  {
+    "ath_id": null,
+    "last": "Perrie",
+    "first": "Sam",
+    "gender": "M",
+    "age": "15",
+    "event": "100 IM",
+    "time": "1:11.72",
+    "place": "14"
+  },
+  {
+    "ath_id": null,
+    "last": "Stevenson",
+    "first": "Skye",
+    "gender": "F",
+    "age": "12",
+    "event": "50 Freestyle",
+    "time": "35.67",
+    "place": "35"
+  },
+  {
+    "ath_id": null,
+    "last": "Stevenson",
+    "first": "Skye",
+    "gender": "F",
+    "age": "12",
+    "event": "50 Backstroke",
+    "time": "44.08",
+    "place": "33"
+  },
+  {
+    "ath_id": null,
+    "last": "Stevenson",
+    "first": "Skye",
+    "gender": "F",
+    "age": "12",
+    "event": "50 Breaststroke",
+    "time": "44.29",
+    "place": "13"
+  },
+  {
+    "ath_id": null,
+    "last": "Stevenson",
+    "first": "Skye",
+    "gender": "F",
+    "age": "12",
+    "event": "50 Butterfly",
+    "time": "40.90",
+    "place": "28"
+  },
+  {
+    "ath_id": null,
+    "last": "Stevenson",
+    "first": "Skye",
+    "gender": "F",
+    "age": "12",
+    "event": "100 IM",
+    "time": "1:29.32",
+    "place": "26"
+  },
+  {
+    "ath_id": null,
+    "last": "Stone",
+    "first": "Jessica",
+    "gender": "F",
+    "age": "12",
+    "event": "50 Freestyle",
+    "time": "37.08",
+    "place": "40"
+  },
+  {
+    "ath_id": null,
+    "last": "Stone",
+    "first": "Jessica",
+    "gender": "F",
+    "age": "12",
+    "event": "50 Backstroke",
+    "time": "47.34",
+    "place": "38"
+  },
+  {
+    "ath_id": null,
+    "last": "Stone",
+    "first": "Jessica",
+    "gender": "F",
+    "age": "12",
+    "event": "50 Breaststroke",
+    "time": "44.50",
+    "place": "15"
+  },
+  {
+    "ath_id": null,
+    "last": "Stone",
+    "first": "Jessica",
+    "gender": "F",
+    "age": "12",
+    "event": "50 Butterfly",
+    "time": "40.36",
+    "place": "26"
+  },
+  {
+    "ath_id": null,
+    "last": "Stone",
+    "first": "Jessica",
+    "gender": "F",
+    "age": "12",
+    "event": "100 IM",
+    "time": "1:32.21",
+    "place": "36"
+  },
+  {
+    "ath_id": null,
+    "last": "Thompson",
+    "first": "Emma",
+    "gender": "F",
+    "age": "11",
+    "event": "50 Freestyle",
+    "time": "31.80",
+    "place": "6"
+  },
+  {
+    "ath_id": null,
+    "last": "Thompson",
+    "first": "Emma",
+    "gender": "F",
+    "age": "11",
+    "event": "50 Freestyle",
+    "time": "32.16",
+    "place": "9"
+  },
+  {
+    "ath_id": null,
+    "last": "Thompson",
+    "first": "Emma",
+    "gender": "F",
+    "age": "11",
+    "event": "50 Freestyle",
+    "time": "32.75",
+    "place": ""
+  },
+  {
+    "ath_id": null,
+    "last": "Thompson",
+    "first": "Emma",
+    "gender": "F",
+    "age": "11",
+    "event": "50 Backstroke",
+    "time": "39.21",
+    "place": ""
+  },
+  {
+    "ath_id": null,
+    "last": "Thompson",
+    "first": "Emma",
+    "gender": "F",
+    "age": "11",
+    "event": "50 Backstroke",
+    "time": "40.69",
+    "place": "23"
+  },
+  {
+    "ath_id": null,
+    "last": "Thompson",
+    "first": "Emma",
+    "gender": "F",
+    "age": "11",
+    "event": "50 Breaststroke",
+    "time": "42.12",
+    "place": "9"
+  },
+  {
+    "ath_id": null,
+    "last": "Thompson",
+    "first": "Emma",
+    "gender": "F",
+    "age": "11",
+    "event": "50 Breaststroke",
+    "time": "42.62",
+    "place": "9"
+  },
+  {
+    "ath_id": null,
+    "last": "Thompson",
+    "first": "Emma",
+    "gender": "F",
+    "age": "11",
+    "event": "50 Butterfly",
+    "time": "35.07",
+    "place": "3"
+  },
+  {
+    "ath_id": null,
+    "last": "Thompson",
+    "first": "Emma",
+    "gender": "F",
+    "age": "11",
+    "event": "50 Butterfly",
+    "time": "35.32",
+    "place": "2"
+  },
+  {
+    "ath_id": null,
+    "last": "Thompson",
+    "first": "Emma",
+    "gender": "F",
+    "age": "11",
+    "event": "100 IM",
+    "time": "1:18.87",
+    "place": "3"
+  },
+  {
+    "ath_id": null,
+    "last": "Thompson",
+    "first": "Emma",
+    "gender": "F",
+    "age": "11",
+    "event": "100 IM",
+    "time": "1:20.45",
+    "place": "3"
+  }
+]

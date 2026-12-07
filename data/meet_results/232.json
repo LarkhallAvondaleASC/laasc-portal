@@ -131,56 +131,6 @@
   },
   {
     "ath_id": null,
-    "last": "Connor",
-    "first": "Richard",
-    "gender": "M",
-    "age": "11",
-    "event": "100 Freestyle",
-    "time": "1:20.18",
-    "place": "15"
-  },
-  {
-    "ath_id": null,
-    "last": "Connor",
-    "first": "Richard",
-    "gender": "M",
-    "age": "11",
-    "event": "200 Freestyle",
-    "time": "2:55.46",
-    "place": "12"
-  },
-  {
-    "ath_id": null,
-    "last": "Connor",
-    "first": "Richard",
-    "gender": "M",
-    "age": "11",
-    "event": "100 Backstroke",
-    "time": "1:29.26",
-    "place": "11"
-  },
-  {
-    "ath_id": null,
-    "last": "Connor",
-    "first": "Richard",
-    "gender": "M",
-    "age": "11",
-    "event": "100 Butterfly",
-    "time": "1:49.96",
-    "place": "16"
-  },
-  {
-    "ath_id": null,
-    "last": "Connor",
-    "first": "Richard",
-    "gender": "M",
-    "age": "11",
-    "event": "200 IM",
-    "time": "DQ",
-    "place": ""
-  },
-  {
-    "ath_id": null,
     "last": "Easton",
     "first": "Joshua",
     "gender": "M",

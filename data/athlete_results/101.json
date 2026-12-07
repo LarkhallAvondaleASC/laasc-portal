@@ -1,41 +1,5 @@
 [
   {
-    "meet_id": 183,
-    "meet": "Club Time Trials November 2024",
-    "date": "2024-11-04",
-    "course": "SCM",
-    "event": "50 Freestyle",
-    "time": "40.65",
-    "place": ""
-  },
-  {
-    "meet_id": 183,
-    "meet": "Club Time Trials November 2024",
-    "date": "2024-11-04",
-    "course": "SCM",
-    "event": "100 Breaststroke",
-    "time": "2:05.59",
-    "place": ""
-  },
-  {
-    "meet_id": 184,
-    "meet": "Dumfries ASC Advent Open 2024",
-    "date": "2024-11-22",
-    "course": "SCM",
-    "event": "100 Backstroke",
-    "time": "1:43.00",
-    "place": "15"
-  },
-  {
-    "meet_id": 184,
-    "meet": "Dumfries ASC Advent Open 2024",
-    "date": "2024-11-22",
-    "course": "SCM",
-    "event": "100 IM",
-    "time": "1:46.84",
-    "place": "17"
-  },
-  {
     "meet_id": 186,
     "meet": "Larkhall Club Championships 20",
     "date": "2024-12-08",
@@ -997,5 +961,50 @@
     "event": "50 Backstroke",
     "time": "45.33",
     "place": ""
+  },
+  {
+    "meet_id": 295,
+    "meet": "Dumfries ASC Advent Open 2026",
+    "date": "2026-12-04",
+    "course": "SCM",
+    "event": "100 Freestyle",
+    "time": "1:21.97",
+    "place": "50"
+  },
+  {
+    "meet_id": 295,
+    "meet": "Dumfries ASC Advent Open 2026",
+    "date": "2026-12-04",
+    "course": "SCM",
+    "event": "400 Freestyle",
+    "time": "6:14.21",
+    "place": "26"
+  },
+  {
+    "meet_id": 295,
+    "meet": "Dumfries ASC Advent Open 2026",
+    "date": "2026-12-04",
+    "course": "SCM",
+    "event": "50 Breaststroke",
+    "time": "49.91",
+    "place": "30"
+  },
+  {
+    "meet_id": 295,
+    "meet": "Dumfries ASC Advent Open 2026",
+    "date": "2026-12-04",
+    "course": "SCM",
+    "event": "200 Breaststroke",
+    "time": "3:42.56",
+    "place": "25"
+  },
+  {
+    "meet_id": 295,
+    "meet": "Dumfries ASC Advent Open 2026",
+    "date": "2026-12-04",
+    "course": "SCM",
+    "event": "50 Butterfly",
+    "time": "43.78",
+    "place": "37"
   }
 ]

@@ -1,41 +1,5 @@
 [
   {
-    "meet_id": 183,
-    "meet": "Club Time Trials November 2024",
-    "date": "2024-11-04",
-    "course": "SCM",
-    "event": "50 Freestyle",
-    "time": "41.54",
-    "place": ""
-  },
-  {
-    "meet_id": 183,
-    "meet": "Club Time Trials November 2024",
-    "date": "2024-11-04",
-    "course": "SCM",
-    "event": "100 Breaststroke",
-    "time": "2:05.94",
-    "place": ""
-  },
-  {
-    "meet_id": 185,
-    "meet": "South Lanarkshire Development",
-    "date": "2024-11-16",
-    "course": "SCM",
-    "event": "100 Backstroke",
-    "time": "1:49.17",
-    "place": "9"
-  },
-  {
-    "meet_id": 185,
-    "meet": "South Lanarkshire Development",
-    "date": "2024-11-16",
-    "course": "SCM",
-    "event": "100 Breaststroke",
-    "time": "2:06.01",
-    "place": "11"
-  },
-  {
     "meet_id": 186,
     "meet": "Larkhall Club Championships 20",
     "date": "2024-12-08",

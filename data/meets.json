@@ -1,15 +1,15 @@
 [
   {
+    "id": 298,
+    "name": "Larkhall Club Championships 20",
+    "course": "SCM",
+    "date": "2026-12-06"
+  },
+  {
     "id": 295,
     "name": "Dumfries ASC Advent Open 2026",
     "course": "SCM",
     "date": "2026-12-04"
-  },
-  {
-    "id": 297,
-    "name": "Kingston Sprints 2026",
-    "course": "SCM",
-    "date": "2026-11-28"
   },
   {
     "id": 296,
@@ -108,14 +108,14 @@
     "date": "2026-07-11"
   },
   {
-    "id": 275,
-    "name": "Temple Swimming Club 50th Anni",
+    "id": 270,
+    "name": "REN96 Development Meet 2026",
     "course": "SCM",
     "date": "2026-06-20"
   },
   {
-    "id": 270,
-    "name": "REN96 Development Meet 2026",
+    "id": 275,
+    "name": "Temple Swimming Club 50th Anni",
     "course": "SCM",
     "date": "2026-06-20"
   },
@@ -174,15 +174,15 @@
     "date": "2026-04-27"
   },
   {
-    "id": 260,
-    "name": "EK Long Course Age Group Meet",
-    "course": "LCM",
-    "date": "2026-04-25"
-  },
-  {
     "id": 267,
     "name": "FVT Spring & Dev Meet_25 & 26",
     "course": "SCM",
+    "date": "2026-04-25"
+  },
+  {
+    "id": 260,
+    "name": "EK Long Course Age Group Meet",
+    "course": "LCM",
     "date": "2026-04-25"
   },
   {
@@ -204,6 +204,12 @@
     "date": "2026-03-21"
   },
   {
+    "id": 274,
+    "name": "WoS Regional Championships for",
+    "course": "SCM",
+    "date": "2026-03-14"
+  },
+  {
     "id": 259,
     "name": "Club 200 fly",
     "course": "SCM",
@@ -212,12 +218,6 @@
   {
     "id": 255,
     "name": "Cumbernauld Spring Open Meet 2",
-    "course": "SCM",
-    "date": "2026-03-14"
-  },
-  {
-    "id": 274,
-    "name": "WoS Regional Championships for",
     "course": "SCM",
     "date": "2026-03-14"
   },
@@ -402,15 +402,15 @@
     "date": "2025-05-17"
   },
   {
-    "id": 200,
-    "name": "2025 WD LC May AG Meet",
-    "course": "LCM",
-    "date": "2025-05-10"
-  },
-  {
     "id": 204,
     "name": "South Lanarkshire Development",
     "course": "SCM",
+    "date": "2025-05-10"
+  },
+  {
+    "id": 200,
+    "name": "2025 WD LC May AG Meet",
+    "course": "LCM",
     "date": "2025-05-10"
   },
   {
@@ -474,14 +474,14 @@
     "date": "2025-02-22"
   },
   {
-    "id": 189,
-    "name": "Hearts Fast February",
+    "id": 190,
+    "name": "Glenrothes Spring Meet",
     "course": "SCM",
     "date": "2025-02-22"
   },
   {
-    "id": 190,
-    "name": "Glenrothes Spring Meet",
+    "id": 189,
+    "name": "Hearts Fast February",
     "course": "SCM",
     "date": "2025-02-22"
   },
@@ -520,47 +520,5 @@
     "name": "Larkhall Club Championships 20",
     "course": "SCM",
     "date": "2024-12-08"
-  },
-  {
-    "id": 223,
-    "name": "EKASC Club Championships 2024",
-    "course": "SCM",
-    "date": "2024-11-23"
-  },
-  {
-    "id": 184,
-    "name": "Dumfries ASC Advent Open 2024",
-    "course": "SCM",
-    "date": "2024-11-22"
-  },
-  {
-    "id": 185,
-    "name": "South Lanarkshire Development",
-    "course": "SCM",
-    "date": "2024-11-16"
-  },
-  {
-    "id": 222,
-    "name": "South Lanarkshire Schools 2024",
-    "course": "SCM",
-    "date": "2024-11-15"
-  },
-  {
-    "id": 176,
-    "name": "2024 WD Short Course Champions",
-    "course": "SCM",
-    "date": "2024-11-09"
-  },
-  {
-    "id": 183,
-    "name": "Club Time Trials November 2024",
-    "course": "SCM",
-    "date": "2024-11-04"
-  },
-  {
-    "id": 208,
-    "name": "Ren 96 Open Meet 2024",
-    "course": "SCM",
-    "date": "2024-11-01"
   }
 ]

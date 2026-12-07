@@ -171,36 +171,6 @@
   },
   {
     "ath_id": null,
-    "last": "Connor",
-    "first": "Richard",
-    "gender": "M",
-    "age": "12",
-    "event": "50 Freestyle",
-    "time": "34.95",
-    "place": "8"
-  },
-  {
-    "ath_id": null,
-    "last": "Connor",
-    "first": "Richard",
-    "gender": "M",
-    "age": "12",
-    "event": "50 Backstroke",
-    "time": "41.62",
-    "place": "5"
-  },
-  {
-    "ath_id": null,
-    "last": "Connor",
-    "first": "Richard",
-    "gender": "M",
-    "age": "12",
-    "event": "50 Breaststroke",
-    "time": "51.65",
-    "place": "8"
-  },
-  {
-    "ath_id": null,
     "last": "Jones",
     "first": "Sam",
     "gender": "M",

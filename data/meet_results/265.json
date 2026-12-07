@@ -331,36 +331,6 @@
   },
   {
     "ath_id": null,
-    "last": "Connor",
-    "first": "Richard",
-    "gender": "M",
-    "age": "12",
-    "event": "50 Freestyle",
-    "time": "33.46",
-    "place": ""
-  },
-  {
-    "ath_id": null,
-    "last": "Connor",
-    "first": "Richard",
-    "gender": "M",
-    "age": "12",
-    "event": "100 Backstroke",
-    "time": "1:27.04",
-    "place": ""
-  },
-  {
-    "ath_id": null,
-    "last": "Connor",
-    "first": "Richard",
-    "gender": "M",
-    "age": "12",
-    "event": "200 IM",
-    "time": "3:20.22",
-    "place": ""
-  },
-  {
-    "ath_id": null,
     "last": "De Fazio",
     "first": "Finlay",
     "gender": "M",

@@ -81,36 +81,6 @@
   },
   {
     "ath_id": null,
-    "last": "Connor",
-    "first": "Richard",
-    "gender": "M",
-    "age": "11",
-    "event": "100 Freestyle",
-    "time": "1:20.00",
-    "place": "2"
-  },
-  {
-    "ath_id": null,
-    "last": "Connor",
-    "first": "Richard",
-    "gender": "M",
-    "age": "11",
-    "event": "100 Breaststroke",
-    "time": "1:48.63",
-    "place": "1"
-  },
-  {
-    "ath_id": null,
-    "last": "Connor",
-    "first": "Richard",
-    "gender": "M",
-    "age": "11",
-    "event": "100 Butterfly",
-    "time": "1:38.69",
-    "place": "2"
-  },
-  {
-    "ath_id": null,
     "last": "Easton",
     "first": "Joshua",
     "gender": "M",

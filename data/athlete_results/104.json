@@ -1,41 +1,5 @@
 [
   {
-    "meet_id": 183,
-    "meet": "Club Time Trials November 2024",
-    "date": "2024-11-04",
-    "course": "SCM",
-    "event": "50 Freestyle",
-    "time": "36.62",
-    "place": ""
-  },
-  {
-    "meet_id": 183,
-    "meet": "Club Time Trials November 2024",
-    "date": "2024-11-04",
-    "course": "SCM",
-    "event": "100 Breaststroke",
-    "time": "1:51.25",
-    "place": ""
-  },
-  {
-    "meet_id": 185,
-    "meet": "South Lanarkshire Development",
-    "date": "2024-11-16",
-    "course": "SCM",
-    "event": "100 Backstroke",
-    "time": "1:32.58",
-    "place": "1"
-  },
-  {
-    "meet_id": 185,
-    "meet": "South Lanarkshire Development",
-    "date": "2024-11-16",
-    "course": "SCM",
-    "event": "100 Breaststroke",
-    "time": "1:48.34",
-    "place": "2"
-  },
-  {
     "meet_id": 186,
     "meet": "Larkhall Club Championships 20",
     "date": "2024-12-08",
@@ -1411,5 +1375,122 @@
     "event": "200 IM",
     "time": "3:02.74",
     "place": "14"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Freestyle",
+    "time": "29.16",
+    "place": ""
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Freestyle",
+    "time": "29.43",
+    "place": "9"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Freestyle",
+    "time": "29.80",
+    "place": "9"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Backstroke",
+    "time": "33.79",
+    "place": ""
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Backstroke",
+    "time": "33.94",
+    "place": "7"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Backstroke",
+    "time": "35.49",
+    "place": "10"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Breaststroke",
+    "time": "40.60",
+    "place": "15"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Butterfly",
+    "time": "34.38",
+    "place": "15"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "100 IM",
+    "time": "1:18.43",
+    "place": "14"
+  },
+  {
+    "meet_id": 295,
+    "meet": "Dumfries ASC Advent Open 2026",
+    "date": "2026-12-04",
+    "course": "SCM",
+    "event": "50 Freestyle",
+    "time": "30.03",
+    "place": "17"
+  },
+  {
+    "meet_id": 295,
+    "meet": "Dumfries ASC Advent Open 2026",
+    "date": "2026-12-04",
+    "course": "SCM",
+    "event": "200 Freestyle",
+    "time": "2:28.86",
+    "place": "28"
+  },
+  {
+    "meet_id": 295,
+    "meet": "Dumfries ASC Advent Open 2026",
+    "date": "2026-12-04",
+    "course": "SCM",
+    "event": "50 Backstroke",
+    "time": "33.81",
+    "place": "9"
+  },
+  {
+    "meet_id": 295,
+    "meet": "Dumfries ASC Advent Open 2026",
+    "date": "2026-12-04",
+    "course": "SCM",
+    "event": "200 IM",
+    "time": "2:52.44",
+    "place": "22"
   }
 ]

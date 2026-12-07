@@ -439,5 +439,32 @@
     "event": "50 Backstroke",
     "time": "40.02",
     "place": "21"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Backstroke",
+    "time": "40.38",
+    "place": "32"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Breaststroke",
+    "time": "45.45",
+    "place": "34"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "100 IM",
+    "time": "1:32.72",
+    "place": "39"
   }
 ]

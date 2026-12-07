@@ -11,9 +11,9 @@
       {
         "event": "50 Freestyle",
         "course": "SCM",
-        "time": "29.67",
-        "date": "2026-04-20",
-        "meet": "Club Time Trials April 2026"
+        "time": "29.48",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Freestyle",
@@ -35,13 +35,6 @@
         "time": "5:17.90",
         "date": "2026-06-13",
         "meet": "SAST Open meet 13-14 June 2026"
-      },
-      {
-        "event": "800 Freestyle",
-        "course": "SCM",
-        "time": "11:48.76",
-        "date": "2024-11-04",
-        "meet": "Club Time Trials November 2024"
       },
       {
         "event": "50 Backstroke",
@@ -67,16 +60,16 @@
       {
         "event": "50 Breaststroke",
         "course": "SCM",
-        "time": "36.62",
-        "date": "2026-06-13",
-        "meet": "SAST Open meet 13-14 June 2026"
+        "time": "36.26",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Breaststroke",
         "course": "SCM",
         "time": "1:21.65",
-        "date": "2026-06-13",
-        "meet": "SAST Open meet 13-14 June 2026"
+        "date": "2026-10-17",
+        "meet": "2026 WD Short Course Champions"
       },
       {
         "event": "200 Breaststroke",
@@ -88,9 +81,9 @@
       {
         "event": "50 Butterfly",
         "course": "SCM",
-        "time": "33.62",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "33.00",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Butterfly",
@@ -102,9 +95,9 @@
       {
         "event": "100 IM",
         "course": "SCM",
-        "time": "1:15.27",
-        "date": "2026-05-04",
-        "meet": "Club Time Trials May 2026"
+        "time": "1:12.76",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "200 IM",
@@ -202,8 +195,16 @@
       "district",
       "national"
     ],
-    "season_swims": 14,
-    "improvement": null
+    "season_swims": 36,
+    "improvement": {
+      "avg": 2.47,
+      "events": 4,
+      "best": {
+        "event": "50 Butterfly",
+        "course": "SCM",
+        "pct": 4.93
+      }
+    }
   },
   {
     "id": 3,
@@ -330,16 +331,16 @@
       {
         "event": "50 Freestyle",
         "course": "SCM",
-        "time": "32.38",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "30.82",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Freestyle",
         "course": "SCM",
-        "time": "1:10.24",
-        "date": "2026-06-20",
-        "meet": "REN96 Development Meet 2026"
+        "time": "1:08.66",
+        "date": "2026-11-14",
+        "meet": "Bellshill Sharks Open Meet 202"
       },
       {
         "event": "200 Freestyle",
@@ -351,9 +352,9 @@
       {
         "event": "400 Freestyle",
         "course": "SCM",
-        "time": "5:21.86",
-        "date": "2026-10-05",
-        "meet": "Club Time Trials Oct 2026"
+        "time": "5:20.70",
+        "date": "2026-12-04",
+        "meet": "Dumfries ASC Advent Open 2026"
       },
       {
         "event": "800 Freestyle",
@@ -365,9 +366,9 @@
       {
         "event": "50 Backstroke",
         "course": "SCM",
-        "time": "35.90",
-        "date": "2026-10-17",
-        "meet": "2026 WD Short Course Champions"
+        "time": "35.36",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Backstroke",
@@ -386,16 +387,16 @@
       {
         "event": "50 Breaststroke",
         "course": "SCM",
-        "time": "40.48",
-        "date": "2026-09-07",
-        "meet": "Club Time Trials September 202"
+        "time": "38.90",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Breaststroke",
         "course": "SCM",
-        "time": "1:29.10",
-        "date": "2026-10-17",
-        "meet": "2026 WD Short Course Champions"
+        "time": "1:28.34",
+        "date": "2026-11-14",
+        "meet": "Bellshill Sharks Open Meet 202"
       },
       {
         "event": "200 Breaststroke",
@@ -423,21 +424,21 @@
         "course": "SCM",
         "time": "3:01.03",
         "date": "2026-03-14",
-        "meet": "Cumbernauld Spring Open Meet 2"
+        "meet": "Club 200 fly"
       },
       {
         "event": "100 IM",
         "course": "SCM",
-        "time": "1:17.34",
-        "date": "2026-10-17",
-        "meet": "2026 WD Short Course Champions"
+        "time": "1:16.70",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "200 IM",
         "course": "SCM",
-        "time": "2:50.51",
-        "date": "2026-06-13",
-        "meet": "SAST Open meet 13-14 June 2026"
+        "time": "2:44.77",
+        "date": "2026-11-14",
+        "meet": "Bellshill Sharks Open Meet 202"
       },
       {
         "event": "400 IM",
@@ -513,14 +514,14 @@
     "badges": [
       "district"
     ],
-    "season_swims": 23,
+    "season_swims": 44,
     "improvement": {
-      "avg": 2.63,
-      "events": 9,
+      "avg": 3.76,
+      "events": 11,
       "best": {
         "event": "100 IM",
         "course": "SCM",
-        "pct": 6.82
+        "pct": 7.59
       }
     }
   },
@@ -528,7 +529,7 @@
     "id": 168,
     "last": "Allison",
     "first": "Liam",
-    "age": "10",
+    "age": "11",
     "gender": "M",
     "group": "DEV",
     "subgroup": "",
@@ -606,7 +607,7 @@
     "id": 175,
     "last": "Asher",
     "first": "Kirsty",
-    "age": "7",
+    "age": "8",
     "gender": "F",
     "group": "DEV",
     "subgroup": "",
@@ -769,7 +770,7 @@
     "id": 153,
     "last": "Black",
     "first": "Erin",
-    "age": "9",
+    "age": "10",
     "gender": "F",
     "group": "DEV",
     "subgroup": "ML",
@@ -836,6 +837,19 @@
     "improvement": null
   },
   {
+    "id": 189,
+    "last": "Black",
+    "first": "Jamie",
+    "age": "10",
+    "gender": "M",
+    "group": "DEV",
+    "subgroup": "",
+    "pbs": [],
+    "badges": [],
+    "season_swims": 0,
+    "improvement": null
+  },
+  {
     "id": 104,
     "last": "Buchan",
     "first": "Oliver",
@@ -847,9 +861,9 @@
       {
         "event": "50 Freestyle",
         "course": "SCM",
-        "time": "29.53",
-        "date": "2026-06-07",
-        "meet": "2026 Clyde Coast Mini League F"
+        "time": "29.16",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Freestyle",
@@ -861,9 +875,9 @@
       {
         "event": "200 Freestyle",
         "course": "SCM",
-        "time": "2:44.36",
-        "date": "2026-03-02",
-        "meet": "Club Time Trials March 2026"
+        "time": "2:28.86",
+        "date": "2026-12-04",
+        "meet": "Dumfries ASC Advent Open 2026"
       },
       {
         "event": "400 Freestyle",
@@ -882,9 +896,9 @@
       {
         "event": "50 Backstroke",
         "course": "SCM",
-        "time": "33.84",
-        "date": "2026-10-05",
-        "meet": "Club Time Trials Oct 2026"
+        "time": "33.79",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Backstroke",
@@ -903,9 +917,9 @@
       {
         "event": "50 Breaststroke",
         "course": "SCM",
-        "time": "41.31",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "40.60",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Breaststroke",
@@ -952,9 +966,9 @@
       {
         "event": "200 IM",
         "course": "SCM",
-        "time": "2:53.06",
-        "date": "2026-09-05",
-        "meet": "South Lanarkshire Development"
+        "time": "2:52.44",
+        "date": "2026-12-04",
+        "meet": "Dumfries ASC Advent Open 2026"
       },
       {
         "event": "400 IM",
@@ -1017,14 +1031,14 @@
       "district",
       "national"
     ],
-    "season_swims": 22,
+    "season_swims": 35,
     "improvement": {
-      "avg": 3.32,
-      "events": 8,
+      "avg": 3.94,
+      "events": 10,
       "best": {
-        "event": "100 IM",
+        "event": "200 Freestyle",
         "course": "SCM",
-        "pct": 5.95
+        "pct": 9.43
       }
     }
   },
@@ -1413,9 +1427,9 @@
       {
         "event": "50 Breaststroke",
         "course": "SCM",
-        "time": "56.55",
-        "date": "2026-10-31",
-        "meet": "south lanarkshire dev meet 6"
+        "time": "54.87",
+        "date": "2026-11-14",
+        "meet": "Bellshill Sharks Open Meet 202"
       },
       {
         "event": "100 Breaststroke",
@@ -1433,9 +1447,9 @@
       }
     ],
     "badges": [],
-    "season_swims": 13,
+    "season_swims": 15,
     "improvement": {
-      "avg": 5.9,
+      "avg": 6.39,
       "events": 6,
       "best": {
         "event": "50 Butterfly",
@@ -1638,9 +1652,9 @@
       {
         "event": "100 Freestyle",
         "course": "SCM",
-        "time": "1:10.76",
-        "date": "2026-10-31",
-        "meet": "south lanarkshire dev meet 6"
+        "time": "1:10.41",
+        "date": "2026-11-14",
+        "meet": "Bellshill Sharks Open Meet 202"
       },
       {
         "event": "200 Freestyle",
@@ -1659,9 +1673,9 @@
       {
         "event": "50 Backstroke",
         "course": "SCM",
-        "time": "39.04",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "38.86",
+        "date": "2026-11-14",
+        "meet": "Bellshill Sharks Open Meet 202"
       },
       {
         "event": "100 Backstroke",
@@ -1680,9 +1694,9 @@
       {
         "event": "50 Breaststroke",
         "course": "SCM",
-        "time": "43.69",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "43.58",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Breaststroke",
@@ -1708,9 +1722,9 @@
       {
         "event": "100 IM",
         "course": "SCM",
-        "time": "1:25.13",
-        "date": "2026-04-25",
-        "meet": "FVT Spring & Dev Meet_25 & 26"
+        "time": "1:24.78",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "200 IM",
@@ -1737,193 +1751,14 @@
     "badges": [
       "district"
     ],
-    "season_swims": 19,
+    "season_swims": 33,
     "improvement": {
-      "avg": 3.96,
-      "events": 7,
+      "avg": 3.67,
+      "events": 8,
       "best": {
         "event": "400 Freestyle",
         "course": "SCM",
         "pct": 12.6
-      }
-    }
-  },
-  {
-    "id": 19,
-    "last": "Connor",
-    "first": "Richard",
-    "age": "12",
-    "gender": "M",
-    "group": "TRN",
-    "subgroup": "ML",
-    "pbs": [
-      {
-        "event": "50 Freestyle",
-        "course": "SCM",
-        "time": "33.21",
-        "date": "2026-06-13",
-        "meet": "SAST Open meet 13-14 June 2026"
-      },
-      {
-        "event": "100 Freestyle",
-        "course": "SCM",
-        "time": "1:16.49",
-        "date": "2026-06-01",
-        "meet": "Club Time Trials June 2026"
-      },
-      {
-        "event": "200 Freestyle",
-        "course": "SCM",
-        "time": "2:41.53",
-        "date": "2026-09-26",
-        "meet": "FVT Autumn Development Meet"
-      },
-      {
-        "event": "400 Freestyle",
-        "course": "SCM",
-        "time": "6:18.39",
-        "date": "2025-09-01",
-        "meet": "Club Time Trials September 202"
-      },
-      {
-        "event": "800 Freestyle",
-        "course": "SCM",
-        "time": "13:09.27",
-        "date": "2025-11-03",
-        "meet": "Club Time Trials November 2025"
-      },
-      {
-        "event": "50 Backstroke",
-        "course": "SCM",
-        "time": "37.66",
-        "date": "2026-03-11",
-        "meet": "South Lanarkshire Schools 2026"
-      },
-      {
-        "event": "100 Backstroke",
-        "course": "SCM",
-        "time": "1:19.74",
-        "date": "2026-09-05",
-        "meet": "South Lanarkshire Development"
-      },
-      {
-        "event": "200 Backstroke",
-        "course": "SCM",
-        "time": "3:10.50",
-        "date": "2026-06-01",
-        "meet": "Club Time Trials June 2026"
-      },
-      {
-        "event": "50 Breaststroke",
-        "course": "SCM",
-        "time": "48.68",
-        "date": "2025-10-25",
-        "meet": "RB Spooky Splash Development m"
-      },
-      {
-        "event": "100 Breaststroke",
-        "course": "SCM",
-        "time": "1:46.29",
-        "date": "2025-10-25",
-        "meet": "RB Spooky Splash Development m"
-      },
-      {
-        "event": "200 Breaststroke",
-        "course": "SCM",
-        "time": "3:51.51",
-        "date": "2026-05-04",
-        "meet": "Club Time Trials May 2026"
-      },
-      {
-        "event": "50 Butterfly",
-        "course": "SCM",
-        "time": "37.29",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
-      },
-      {
-        "event": "100 Butterfly",
-        "course": "SCM",
-        "time": "1:38.09",
-        "date": "2026-09-26",
-        "meet": "FVT Autumn Development Meet"
-      },
-      {
-        "event": "200 Butterfly",
-        "course": "SCM",
-        "time": "3:51.59",
-        "date": "2026-09-07",
-        "meet": "Club Time Trials September 202"
-      },
-      {
-        "event": "100 IM",
-        "course": "SCM",
-        "time": "1:28.48",
-        "date": "2025-09-27",
-        "meet": "Forth Valley Tridents Developm"
-      },
-      {
-        "event": "200 IM",
-        "course": "SCM",
-        "time": "3:20.22",
-        "date": "2026-04-20",
-        "meet": "Club Time Trials April 2026"
-      },
-      {
-        "event": "50 Freestyle",
-        "course": "LCM",
-        "time": "34.95",
-        "date": "2026-03-21",
-        "meet": "2026 WD Long Course March Meet"
-      },
-      {
-        "event": "50 Backstroke",
-        "course": "LCM",
-        "time": "40.41",
-        "date": "2025-01-24",
-        "meet": "Scottish Schools Championships"
-      },
-      {
-        "event": "100 Backstroke",
-        "course": "LCM",
-        "time": "1:26.03",
-        "date": "2026-02-07",
-        "meet": "2026 WD Long Course Championsh"
-      },
-      {
-        "event": "50 Breaststroke",
-        "course": "LCM",
-        "time": "51.65",
-        "date": "2026-03-21",
-        "meet": "2026 WD Long Course March Meet"
-      },
-      {
-        "event": "100 Breaststroke",
-        "course": "LCM",
-        "time": "1:51.98",
-        "date": "2026-02-07",
-        "meet": "2026 WD Long Course Championsh"
-      },
-      {
-        "event": "50 Butterfly",
-        "course": "LCM",
-        "time": "41.71",
-        "date": "2026-02-07",
-        "meet": "2026 WD Long Course Championsh"
-      }
-    ],
-    "badges": [
-      "district",
-      "national"
-    ],
-    "season_swims": 11,
-    "improvement": {
-      "avg": 2.41,
-      "events": 4,
-      "best": {
-        "event": "200 Freestyle",
-        "course": "SCM",
-        "pct": 4.84
       }
     }
   },
@@ -2122,9 +1957,9 @@
       {
         "event": "50 Freestyle",
         "course": "SCM",
-        "time": "28.77",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "27.88",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Freestyle",
@@ -2178,9 +2013,9 @@
       {
         "event": "50 Breaststroke",
         "course": "SCM",
-        "time": "37.03",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "36.14",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Breaststroke",
@@ -2220,9 +2055,9 @@
       {
         "event": "100 IM",
         "course": "SCM",
-        "time": "1:27.36",
-        "date": "2025-02-03",
-        "meet": "Club Time Trials February 2025"
+        "time": "1:10.29",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "200 IM",
@@ -2299,14 +2134,14 @@
       "district",
       "national"
     ],
-    "season_swims": 15,
+    "season_swims": 23,
     "improvement": {
-      "avg": 5.14,
-      "events": 8,
+      "avg": 7.34,
+      "events": 9,
       "best": {
-        "event": "200 Butterfly",
+        "event": "100 IM",
         "course": "SCM",
-        "pct": 12.63
+        "pct": 19.54
       }
     }
   },
@@ -2976,9 +2811,9 @@
       {
         "event": "50 Freestyle",
         "course": "SCM",
-        "time": "34.18",
-        "date": "2026-06-13",
-        "meet": "SAST Open meet 13-14 June 2026"
+        "time": "33.64",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Freestyle",
@@ -2990,9 +2825,9 @@
       {
         "event": "200 Freestyle",
         "course": "SCM",
-        "time": "2:50.76",
-        "date": "2026-10-03",
-        "meet": "South Lanarkshire Development"
+        "time": "2:43.38",
+        "date": "2026-11-14",
+        "meet": "Bellshill Sharks Open Meet 202"
       },
       {
         "event": "400 Freestyle",
@@ -3011,9 +2846,9 @@
       {
         "event": "50 Backstroke",
         "course": "SCM",
-        "time": "40.96",
-        "date": "2026-03-11",
-        "meet": "South Lanarkshire Schools 2026"
+        "time": "38.28",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Backstroke",
@@ -3046,23 +2881,23 @@
       {
         "event": "50 Butterfly",
         "course": "SCM",
-        "time": "42.56",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "40.68",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 IM",
         "course": "SCM",
-        "time": "1:38.62",
-        "date": "2025-11-28",
-        "meet": "Larkhall Club Championships 20"
+        "time": "1:30.71",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "200 IM",
         "course": "SCM",
-        "time": "3:14.87",
-        "date": "2026-09-05",
-        "meet": "South Lanarkshire Development"
+        "time": "3:14.73",
+        "date": "2026-11-14",
+        "meet": "Bellshill Sharks Open Meet 202"
       },
       {
         "event": "50 Backstroke",
@@ -3082,14 +2917,14 @@
     "badges": [
       "district"
     ],
-    "season_swims": 11,
+    "season_swims": 23,
     "improvement": {
-      "avg": 5.04,
-      "events": 4,
+      "avg": 6.38,
+      "events": 7,
       "best": {
-        "event": "200 IM",
+        "event": "50 Butterfly",
         "course": "SCM",
-        "pct": 6.65
+        "pct": 9.74
       }
     }
   },
@@ -3230,7 +3065,7 @@
     "id": 33,
     "last": "Hamilton",
     "first": "Leah",
-    "age": "13",
+    "age": "14",
     "gender": "F",
     "group": "TRN",
     "subgroup": "",
@@ -3689,23 +3524,23 @@
       {
         "event": "50 Freestyle",
         "course": "SCM",
-        "time": "32.83",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "30.63",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Freestyle",
         "course": "SCM",
-        "time": "1:12.55",
-        "date": "2026-10-03",
-        "meet": "South Lanarkshire Development"
+        "time": "1:11.12",
+        "date": "2026-11-14",
+        "meet": "Bellshill Sharks Open Meet 202"
       },
       {
         "event": "200 Freestyle",
         "course": "SCM",
-        "time": "2:42.24",
-        "date": "2026-06-13",
-        "meet": "SAST Open meet 13-14 June 2026"
+        "time": "2:35.73",
+        "date": "2026-11-14",
+        "meet": "Bellshill Sharks Open Meet 202"
       },
       {
         "event": "400 Freestyle",
@@ -3717,16 +3552,16 @@
       {
         "event": "50 Backstroke",
         "course": "SCM",
-        "time": "38.43",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "37.56",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Backstroke",
         "course": "SCM",
-        "time": "1:26.03",
-        "date": "2026-10-03",
-        "meet": "South Lanarkshire Development"
+        "time": "1:25.70",
+        "date": "2026-11-14",
+        "meet": "Bellshill Sharks Open Meet 202"
       },
       {
         "event": "200 Backstroke",
@@ -3738,9 +3573,9 @@
       {
         "event": "50 Breaststroke",
         "course": "SCM",
-        "time": "44.44",
-        "date": "2026-09-07",
-        "meet": "Club Time Trials September 202"
+        "time": "42.26",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Breaststroke",
@@ -3759,9 +3594,9 @@
       {
         "event": "50 Butterfly",
         "course": "SCM",
-        "time": "35.29",
-        "date": "2026-10-17",
-        "meet": "2026 WD Short Course Champions"
+        "time": "34.13",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Butterfly",
@@ -3780,9 +3615,9 @@
       {
         "event": "100 IM",
         "course": "SCM",
-        "time": "1:25.27",
-        "date": "2026-10-17",
-        "meet": "2026 WD Short Course Champions"
+        "time": "1:19.76",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "200 IM",
@@ -3795,14 +3630,14 @@
     "badges": [
       "district"
     ],
-    "season_swims": 22,
+    "season_swims": 34,
     "improvement": {
-      "avg": 3.25,
-      "events": 9,
+      "avg": 5.84,
+      "events": 10,
       "best": {
-        "event": "50 Butterfly",
+        "event": "100 IM",
         "course": "SCM",
-        "pct": 6.17
+        "pct": 9.72
       }
     }
   },
@@ -3917,7 +3752,7 @@
     "badges": [
       "district"
     ],
-    "season_swims": 9,
+    "season_swims": 10,
     "improvement": {
       "avg": 4.33,
       "events": 4,
@@ -4143,7 +3978,7 @@
     "id": 178,
     "last": "Little",
     "first": "Ruby",
-    "age": "10",
+    "age": "11",
     "gender": "F",
     "group": "DEV",
     "subgroup": "",
@@ -4308,6 +4143,19 @@
       "regional"
     ],
     "season_swims": 2,
+    "improvement": null
+  },
+  {
+    "id": 190,
+    "last": "MacKinnon",
+    "first": "Charlie",
+    "age": "11",
+    "gender": "M",
+    "group": "DEV",
+    "subgroup": "",
+    "pbs": [],
+    "badges": [],
+    "season_swims": 0,
     "improvement": null
   },
   {
@@ -4597,9 +4445,9 @@
       {
         "event": "50 Freestyle",
         "course": "SCM",
-        "time": "33.78",
-        "date": "2026-06-13",
-        "meet": "SAST Open meet 13-14 June 2026"
+        "time": "33.48",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Freestyle",
@@ -4646,9 +4494,9 @@
       {
         "event": "50 Breaststroke",
         "course": "SCM",
-        "time": "46.40",
-        "date": "2026-08-17",
-        "meet": "Club 50m Time Trials August 20"
+        "time": "45.77",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Breaststroke",
@@ -4674,9 +4522,9 @@
       {
         "event": "100 Butterfly",
         "course": "SCM",
-        "time": "1:34.90",
-        "date": "2026-03-02",
-        "meet": "Club Time Trials March 2026"
+        "time": "1:27.06",
+        "date": "2026-11-14",
+        "meet": "Bellshill Sharks Open Meet 202"
       },
       {
         "event": "200 Butterfly",
@@ -4703,14 +4551,14 @@
     "badges": [
       "district"
     ],
-    "season_swims": 19,
+    "season_swims": 30,
     "improvement": {
-      "avg": 4.07,
-      "events": 7,
+      "avg": 3.9,
+      "events": 10,
       "best": {
-        "event": "100 Breaststroke",
+        "event": "100 Butterfly",
         "course": "SCM",
-        "pct": 7.55
+        "pct": 8.26
       }
     }
   },
@@ -5112,9 +4960,9 @@
       {
         "event": "50 Breaststroke",
         "course": "SCM",
-        "time": "45.57",
-        "date": "2026-09-07",
-        "meet": "Club Time Trials September 202"
+        "time": "45.45",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Breaststroke",
@@ -5154,9 +5002,9 @@
       {
         "event": "100 IM",
         "course": "SCM",
-        "time": "1:36.49",
-        "date": "2026-05-04",
-        "meet": "Club Time Trials May 2026"
+        "time": "1:32.72",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "200 IM",
@@ -5169,10 +5017,10 @@
     "badges": [
       "district"
     ],
-    "season_swims": 12,
+    "season_swims": 15,
     "improvement": {
-      "avg": 3.11,
-      "events": 4,
+      "avg": 3.32,
+      "events": 5,
       "best": {
         "event": "50 Backstroke",
         "course": "SCM",
@@ -5227,9 +5075,9 @@
       {
         "event": "50 Backstroke",
         "course": "SCM",
-        "time": "33.58",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "32.06",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Backstroke",
@@ -5369,14 +5217,14 @@
       "district",
       "national"
     ],
-    "season_swims": 7,
+    "season_swims": 14,
     "improvement": {
-      "avg": 1.12,
+      "avg": 2.24,
       "events": 4,
       "best": {
-        "event": "100 Butterfly",
+        "event": "50 Backstroke",
         "course": "SCM",
-        "pct": 1.31
+        "pct": 5.65
       }
     }
   },
@@ -5485,9 +5333,9 @@
       {
         "event": "50 Freestyle",
         "course": "SCM",
-        "time": "26.96",
-        "date": "2026-10-17",
-        "meet": "2026 WD Short Course Champions"
+        "time": "26.93",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Freestyle",
@@ -5499,9 +5347,9 @@
       {
         "event": "200 Freestyle",
         "course": "SCM",
-        "time": "2:22.08",
-        "date": "2024-11-09",
-        "meet": "2024 WD Short Course Champions"
+        "time": "2:27.41",
+        "date": "2026-03-02",
+        "meet": "Club Time Trials March 2026"
       },
       {
         "event": "400 Freestyle",
@@ -5513,9 +5361,9 @@
       {
         "event": "800 Freestyle",
         "course": "SCM",
-        "time": "10:50.77",
-        "date": "2024-11-04",
-        "meet": "Club Time Trials November 2024"
+        "time": "11:07.47",
+        "date": "2025-11-03",
+        "meet": "Club Time Trials November 2025"
       },
       {
         "event": "50 Backstroke",
@@ -5541,9 +5389,9 @@
       {
         "event": "50 Breaststroke",
         "course": "SCM",
-        "time": "38.54",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "38.39",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Breaststroke",
@@ -5562,9 +5410,9 @@
       {
         "event": "50 Butterfly",
         "course": "SCM",
-        "time": "30.84",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "30.12",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Butterfly",
@@ -5583,16 +5431,16 @@
       {
         "event": "100 IM",
         "course": "SCM",
-        "time": "1:15.04",
-        "date": "2025-03-29",
-        "meet": "Dumfries Spring Splash Graded"
+        "time": "1:11.72",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "200 IM",
         "course": "SCM",
-        "time": "2:40.07",
-        "date": "2026-04-20",
-        "meet": "Club Time Trials April 2026"
+        "time": "2:37.26",
+        "date": "2026-11-14",
+        "meet": "Bellshill Sharks Open Meet 202"
       },
       {
         "event": "400 IM",
@@ -5627,10 +5475,10 @@
       "district",
       "national"
     ],
-    "season_swims": 14,
+    "season_swims": 23,
     "improvement": {
-      "avg": 3.18,
-      "events": 7,
+      "avg": 3.47,
+      "events": 9,
       "best": {
         "event": "400 Freestyle",
         "course": "SCM",
@@ -5776,7 +5624,7 @@
     "id": 82,
     "last": "Scott",
     "first": "Cole",
-    "age": "14",
+    "age": "15",
     "gender": "M",
     "group": "SEN",
     "subgroup": "",
@@ -5784,9 +5632,9 @@
       {
         "event": "50 Freestyle",
         "course": "SCM",
-        "time": "29.01",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "28.97",
+        "date": "2026-12-04",
+        "meet": "Dumfries ASC Advent Open 2026"
       },
       {
         "event": "100 Freestyle",
@@ -5798,9 +5646,9 @@
       {
         "event": "200 Freestyle",
         "course": "SCM",
-        "time": "2:26.21",
-        "date": "2025-11-08",
-        "meet": "2025 WD Short Course Champions"
+        "time": "2:25.02",
+        "date": "2026-12-04",
+        "meet": "Dumfries ASC Advent Open 2026"
       },
       {
         "event": "400 Freestyle",
@@ -5953,10 +5801,10 @@
     "badges": [
       "district"
     ],
-    "season_swims": 13,
+    "season_swims": 15,
     "improvement": {
-      "avg": 2.66,
-      "events": 7,
+      "avg": 2.44,
+      "events": 8,
       "best": {
         "event": "800 Freestyle",
         "course": "SCM",
@@ -6592,9 +6440,9 @@
       {
         "event": "100 Freestyle",
         "course": "SCM",
-        "time": "1:24.51",
-        "date": "2026-09-07",
-        "meet": "Club Time Trials September 202"
+        "time": "1:22.67",
+        "date": "2026-12-04",
+        "meet": "Dumfries ASC Advent Open 2026"
       },
       {
         "event": "200 Freestyle",
@@ -6620,9 +6468,9 @@
       {
         "event": "50 Breaststroke",
         "course": "SCM",
-        "time": "45.25",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "44.29",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Breaststroke",
@@ -6634,16 +6482,16 @@
       {
         "event": "50 Butterfly",
         "course": "SCM",
-        "time": "44.80",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "40.90",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 IM",
         "course": "SCM",
-        "time": "1:31.51",
-        "date": "2026-09-07",
-        "meet": "Club Time Trials September 202"
+        "time": "1:29.32",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "200 IM",
@@ -6653,15 +6501,17 @@
         "meet": "Club Time Trials April 2026"
       }
     ],
-    "badges": [],
-    "season_swims": 14,
+    "badges": [
+      "district"
+    ],
+    "season_swims": 23,
     "improvement": {
-      "avg": 5.79,
+      "avg": 7.91,
       "events": 7,
       "best": {
         "event": "100 IM",
         "course": "SCM",
-        "pct": 13.38
+        "pct": 15.46
       }
     }
   },
@@ -6677,9 +6527,9 @@
       {
         "event": "50 Freestyle",
         "course": "SCM",
-        "time": "34.45",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "33.71",
+        "date": "2026-11-14",
+        "meet": "Bellshill Sharks Open Meet 202"
       },
       {
         "event": "100 Freestyle",
@@ -6733,9 +6583,9 @@
       {
         "event": "50 Breaststroke",
         "course": "SCM",
-        "time": "44.86",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "44.50",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Breaststroke",
@@ -6775,9 +6625,9 @@
       {
         "event": "100 IM",
         "course": "SCM",
-        "time": "1:34.96",
-        "date": "2026-05-04",
-        "meet": "Club Time Trials May 2026"
+        "time": "1:32.21",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "200 IM",
@@ -6790,10 +6640,10 @@
     "badges": [
       "district"
     ],
-    "season_swims": 18,
+    "season_swims": 30,
     "improvement": {
-      "avg": 4.04,
-      "events": 7,
+      "avg": 4.26,
+      "events": 8,
       "best": {
         "event": "200 IM",
         "course": "SCM",
@@ -6827,9 +6677,9 @@
       {
         "event": "200 Freestyle",
         "course": "SCM",
-        "time": "3:18.64",
-        "date": "2026-10-05",
-        "meet": "Club Time Trials Oct 2026"
+        "time": "3:15.40",
+        "date": "2026-11-14",
+        "meet": "Bellshill Sharks Open Meet 202"
       },
       {
         "event": "50 Backstroke",
@@ -6848,9 +6698,9 @@
       {
         "event": "50 Breaststroke",
         "course": "SCM",
-        "time": "52.14",
-        "date": "2026-08-30",
-        "meet": "North Ayrshire Children's Grad"
+        "time": "50.18",
+        "date": "2026-11-14",
+        "meet": "Bellshill Sharks Open Meet 202"
       },
       {
         "event": "100 Breaststroke",
@@ -6882,10 +6732,10 @@
       }
     ],
     "badges": [],
-    "season_swims": 19,
+    "season_swims": 22,
     "improvement": {
-      "avg": 5.17,
-      "events": 5,
+      "avg": 4.93,
+      "events": 6,
       "best": {
         "event": "100 IM",
         "course": "SCM",
@@ -6905,16 +6755,16 @@
       {
         "event": "50 Freestyle",
         "course": "SCM",
-        "time": "32.85",
-        "date": "2026-08-17",
-        "meet": "Club 50m Time Trials August 20"
+        "time": "31.80",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Freestyle",
         "course": "SCM",
-        "time": "1:10.71",
-        "date": "2026-08-30",
-        "meet": "North Ayrshire Children's Grad"
+        "time": "1:09.93",
+        "date": "2026-11-14",
+        "meet": "Bellshill Sharks Open Meet 202"
       },
       {
         "event": "200 Freestyle",
@@ -6940,9 +6790,9 @@
       {
         "event": "50 Backstroke",
         "course": "SCM",
-        "time": "39.51",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "39.21",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "100 Backstroke",
@@ -7003,16 +6853,16 @@
       {
         "event": "100 IM",
         "course": "SCM",
-        "time": "1:24.44",
-        "date": "2026-08-30",
-        "meet": "North Ayrshire Children's Grad"
+        "time": "1:18.87",
+        "date": "2026-11-21",
+        "meet": "2026 WD AG Meet and Relay Cham"
       },
       {
         "event": "200 IM",
         "course": "SCM",
-        "time": "2:52.32",
-        "date": "2026-06-13",
-        "meet": "SAST Open meet 13-14 June 2026"
+        "time": "2:44.88",
+        "date": "2026-11-14",
+        "meet": "Bellshill Sharks Open Meet 202"
       },
       {
         "event": "400 IM",
@@ -7053,16 +6903,29 @@
     "badges": [
       "district"
     ],
-    "season_swims": 16,
+    "season_swims": 36,
     "improvement": {
-      "avg": 2.98,
-      "events": 6,
+      "avg": 3.39,
+      "events": 10,
       "best": {
         "event": "200 Butterfly",
         "course": "SCM",
         "pct": 9.5
       }
     }
+  },
+  {
+    "id": 191,
+    "last": "Vernon",
+    "first": "Bonnie",
+    "age": "9",
+    "gender": "F",
+    "group": "DEV",
+    "subgroup": "",
+    "pbs": [],
+    "badges": [],
+    "season_swims": 0,
+    "improvement": null
   },
   {
     "id": 101,
@@ -7083,9 +6946,9 @@
       {
         "event": "100 Freestyle",
         "course": "SCM",
-        "time": "1:22.60",
-        "date": "2026-02-21",
-        "meet": "South Lanarkshire Development"
+        "time": "1:21.97",
+        "date": "2026-12-04",
+        "meet": "Dumfries ASC Advent Open 2026"
       },
       {
         "event": "200 Freestyle",
@@ -7097,9 +6960,9 @@
       {
         "event": "400 Freestyle",
         "course": "SCM",
-        "time": "6:39.04",
-        "date": "2026-10-05",
-        "meet": "Club Time Trials Oct 2026"
+        "time": "6:14.21",
+        "date": "2026-12-04",
+        "meet": "Dumfries ASC Advent Open 2026"
       },
       {
         "event": "800 Freestyle",
@@ -7146,9 +7009,9 @@
       {
         "event": "200 Breaststroke",
         "course": "SCM",
-        "time": "4:00.58",
-        "date": "2026-05-04",
-        "meet": "Club Time Trials May 2026"
+        "time": "3:42.56",
+        "date": "2026-12-04",
+        "meet": "Dumfries ASC Advent Open 2026"
       },
       {
         "event": "50 Butterfly",
@@ -7187,14 +7050,14 @@
       }
     ],
     "badges": [],
-    "season_swims": 14,
+    "season_swims": 19,
     "improvement": {
-      "avg": 2.35,
-      "events": 7,
+      "avg": 3.4,
+      "events": 9,
       "best": {
         "event": "400 Freestyle",
         "course": "SCM",
-        "pct": 5.49
+        "pct": 11.37
       }
     }
   },
@@ -7380,9 +7243,9 @@
       {
         "event": "50 Freestyle",
         "course": "SCM",
-        "time": "38.42",
-        "date": "2026-09-12",
-        "meet": "EK September Sprints 2026"
+        "time": "38.25",
+        "date": "2026-11-14",
+        "meet": "Bellshill Sharks Open Meet 202"
       },
       {
         "event": "100 Freestyle",
@@ -7456,9 +7319,9 @@
       }
     ],
     "badges": [],
-    "season_swims": 17,
+    "season_swims": 19,
     "improvement": {
-      "avg": 4.48,
+      "avg": 4.52,
       "events": 10,
       "best": {
         "event": "200 IM",

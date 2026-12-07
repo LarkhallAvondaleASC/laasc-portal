@@ -1,23 +1,5 @@
 [
   {
-    "meet_id": 183,
-    "meet": "Club Time Trials November 2024",
-    "date": "2024-11-04",
-    "course": "SCM",
-    "event": "50 Freestyle",
-    "time": "54.70",
-    "place": ""
-  },
-  {
-    "meet_id": 183,
-    "meet": "Club Time Trials November 2024",
-    "date": "2024-11-04",
-    "course": "SCM",
-    "event": "100 Breaststroke",
-    "time": "2:16.10",
-    "place": ""
-  },
-  {
     "meet_id": 186,
     "meet": "Larkhall Club Championships 20",
     "date": "2024-12-08",
@@ -736,5 +718,86 @@
     "event": "100 Breaststroke",
     "time": "1:47.39",
     "place": ""
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Freestyle",
+    "time": "35.67",
+    "place": "35"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Backstroke",
+    "time": "44.08",
+    "place": "33"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Breaststroke",
+    "time": "44.29",
+    "place": "13"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "50 Butterfly",
+    "time": "40.90",
+    "place": "28"
+  },
+  {
+    "meet_id": 296,
+    "meet": "2026 WD AG Meet and Relay Cham",
+    "date": "2026-11-21",
+    "course": "SCM",
+    "event": "100 IM",
+    "time": "1:29.32",
+    "place": "26"
+  },
+  {
+    "meet_id": 295,
+    "meet": "Dumfries ASC Advent Open 2026",
+    "date": "2026-12-04",
+    "course": "SCM",
+    "event": "100 Freestyle",
+    "time": "1:22.67",
+    "place": "38"
+  },
+  {
+    "meet_id": 295,
+    "meet": "Dumfries ASC Advent Open 2026",
+    "date": "2026-12-04",
+    "course": "SCM",
+    "event": "100 Backstroke",
+    "time": "1:37.12",
+    "place": "38"
+  },
+  {
+    "meet_id": 295,
+    "meet": "Dumfries ASC Advent Open 2026",
+    "date": "2026-12-04",
+    "course": "SCM",
+    "event": "50 Breaststroke",
+    "time": "47.01",
+    "place": "15"
+  },
+  {
+    "meet_id": 295,
+    "meet": "Dumfries ASC Advent Open 2026",
+    "date": "2026-12-04",
+    "course": "SCM",
+    "event": "50 Butterfly",
+    "time": "44.19",
+    "place": "23"
   }
 ]
